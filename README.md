@@ -13,12 +13,12 @@ Oracle Certified Java Programmer, Silver SE 11対策として受講した講座�
 | ch4-Javaアルゴリズム.md | 第4章 Javaアルゴリズム | 14 | 基礎アルゴリズム |
 | ch5-配列.md | 第5章 配列 | 9 | 配列の宣言と操作 |
 | ch6-クラス定義.md | 第6章 クラス定義 | 19 | 変数、メソッド、コンストラクタ、アクセス制御 |
-| ch7-継承ポリモフィズム.md | 第7章 継承、ポリモフィズム | 17 | 継承、オーバーライド、抽象クラス、インタフェース |
+| ch7-継承、ポリモフィズム.md | 第7章 継承、ポリモフィズム | 17 | 継承、オーバーライド、抽象クラス、インタフェース |
 | ch8-例外処理.md | 第8章 例外処理 | 13 | try-catch、throws、throw |
 | ch9-ラムダ式.md | 第9章 ラムダ式 | 8 | ネストクラス、匿名クラス、関数型インタフェース、ラムダ式 |
-| ch10-Java8のAPI.md | 第10章 Java 8のAPI | 6 | java.time、LocalDate、LocalTime、LocalDateTime |
-| ch11-Java11追加内容.md | 第11章 Java 11追加内容 | 5 | 可変長引数、var、クラスパス、モジュール・システム |
-| ch12-Java17追加内容.md | 第12章 Java 17追加内容 | 7 | switch式、テキストブロック、パターンマッチング、レコードクラス、シールクラス |
+| ch10-Java 8 のAPI.md | 第10章 Java 8のAPI | 6 | java.time、LocalDate、LocalTime、LocalDateTime |
+| ch11-Java 11 追加内容.md | 第11章 Java 11追加内容 | 5 | 可変長引数、var、クラスパス、モジュール・システム |
+| ch12-Java 17 追加内容.md | 第12章 Java 17追加内容 | 7 | switch式、テキストブロック、パターンマッチング、レコードクラス、シールクラス |
 
 ## 使い方
 
