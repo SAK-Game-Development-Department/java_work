@@ -1,0 +1,207 @@
+{
+  "bookId": 6,
+  "bookTitle": "Java Silver 対策講座",
+  "chapter": 9,
+  "chapterTitle": "ラムダ式",
+  "sectionId": 76,
+  "questionCount": 9,
+  "source": "BOOKNS「問題を解く」(server.bookns.jp global/api/v1 mondais/search・読み取り専用取得)",
+  "fetchedAt": "2026-12-02",
+  "questions": [
+    {
+      "mondaiId": 3421,
+      "mondaiName": "8_2_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "次の修飾子のうち、ネストクラスに付与可能なものをすべて選べ。",
+      "sentakushi": {
+        "A": "static",
+        "B": "private",
+        "C": "protected",
+        "D": "選択肢にネストクラスに付与可能な修飾子は無い。"
+      },
+      "seikai": "A,B,C",
+      "kaisetsu": "Javaの修飾子のうち、static, private, protectedはトップレベルクラスに付与するとコンパイルエラーになります。<br />ただし、ネストクラスには3つの修飾子ともに付与可能です。<br />Javaの試験問題でひっかけ問題で聞かれることがあるので注意してください。",
+      "dndLabel": null,
+      "subsectionId": 424,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 3423,
+      "mondaiName": "8_3_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "次の修飾子のうち、ローカルクラスに付与可能なものをすべて選べ。",
+      "sentakushi": {
+        "A": "アクセス修飾子（public, protected, private）",
+        "B": "static",
+        "C": "final",
+        "D": "選択肢にローカルクラスに付与可能な修飾子は無い。"
+      },
+      "seikai": "C",
+      "kaisetsu": "ローカルクラスとは<strong>メソッド内で定義されたクラス</strong>のことです。<br />ローカルクラスはネストクラスの一種ですが、<strong>アクセス修飾子やstaticを付与することが出来ません</strong>。<br />finalについては付与可能です。",
+      "dndLabel": null,
+      "subsectionId": 425,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 5763,
+      "mondaiName": "8_4_確認問題①",
+      "mondaiType": 1,
+      "mondaiText": "次の選択肢のうち、匿名クラスについて正しくない記述を１つ選択してください。",
+      "sentakushi": {
+        "A": "既存のクラスのサブクラス、もしくはインタフェースを実装するクラスとして定義する",
+        "B": "あるクラスを一度だけ定義、利用して、それ以降利用する必要がない場合に有効である",
+        "C": "名前をもたないネストクラスのことである",
+        "D": "メソッド内でクラスを定義し、メソッド外でインスタンス化して利用する"
+      },
+      "seikai": "D",
+      "kaisetsu": "匿名クラスはメソッド内でクラスを定義し、メソッド内でそのままインスタンス化して利用します。よってDが誤った記述です。<br />その他の記述は全て匿名クラスに関する正しい記述です。",
+      "dndLabel": null,
+      "subsectionId": 426,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 2924,
+      "mondaiName": "8_5_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "Javaの関数型インタフェースについて、正しいものをすべて選びなさい。",
+      "sentakushi": {
+        "A": "関数型インタフェースには抽象メソッドを定義可能である。",
+        "B": "関数型インタフェースにはdefaultメソッドを定義可能である。",
+        "C": "関数型インタフェースにはstaticメソッドを定義可能である。",
+        "D": "関数型インタフェースにはObjectクラスで定義されているpublicメソッドと同名のメソッドを、\r\n抽象メソッドとして定義可能である。"
+      },
+      "seikai": "A,B,C,D",
+      "kaisetsu": "<div>関数型インタフェースもインタフェースですので、抽象メソッド、defaultメソッド、staticメソッドのいずれも定義可能です。<br /><br /></div>\r\n<div>「抽象メソッド」については必ず1つ定義します。未定義もしくは2つ以上定義されている場合、関数型インタフェースではなくなります。</div>\r\n<div><br />「defaultメソッド」と「staticメソッド」については、任意の数だけ定義可能です。未定義でも構いません。<br /><br /></div>\r\n<div>Objectクラスと同名のpublicメソッドを抽象メソッドとして定義可能です。</div>",
+      "dndLabel": null,
+      "subsectionId": 427,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 1633,
+      "mondaiName": "8_6_確認問題②",
+      "mondaiType": 1,
+      "mondaiText": "<div>次のプログラムを確認してください。</div>\r\n<div>\r\n<pre class=\"language-java\"><code>import java.util.function.Predicate;\r\n\r\npublic class Sample {\r\n\tpublic static void main(String[] args) {\r\n\r\n\t\tString str = \"A\";\r\n\t\tPredicate p = (t) -&gt; {\r\n\t\t\treturn t.equals(str);\r\n\t\t};\r\n\t\t str = \"B\";\r\n\t\tSystem.out.println(p.test(\"A\"));\r\n\t}\r\n}</code></pre>\r\n</div>\r\n<div>このプログラムをコンパイル・実行した結果として正しいものを選んでください(1つ選択)</div>",
+      "sentakushi": {
+        "A": "trueと表示される",
+        "B": "falseと表示される",
+        "C": "実行できるが何も表示されない",
+        "D": "コンパイルエラーが発生する",
+        "E": "実行時に例外がスローされる"
+      },
+      "seikai": "D",
+      "kaisetsu": "Predicateをlambda式を利用して実装している。実装自体に問題はないが、lambda式の内部でメソッド内のローカル変数(今回の場合str)を利用する場合、その変数がfinalであるか、もしくは値の変更が行われない変数である必要がある。今回の場合はlambda式を使った直後でstrを変更している。そのためコンパイルエラーになる。",
+      "dndLabel": null,
+      "subsectionId": 428,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.1"
+    },
+    {
+      "mondaiId": 1634,
+      "mondaiName": "8_6_確認問題④",
+      "mondaiType": 1,
+      "mondaiText": "<div>次のプログラムを確認してください。</div>\r\n<div>\r\n<pre class=\"language-java\"><code>import java.util.function.Predicate;\r\n\r\npublic class Sample {\r\n\tpublic static void main(String[] args) {\r\n\r\n\t\tString str = \"A\";\r\n\t\tPredicate p = (str) -&gt; {\r\n\t\t\treturn str.equals(\"Hello\");\r\n\t\t};\r\n\t\t System.out.println(p.test(\"Hello\"));\r\n\t}\r\n}</code></pre>\r\n</div>\r\n<div>このプログラムをコンパイル・実行した結果として正しいものを選んでください(1つ選択)</div>",
+      "sentakushi": {
+        "A": "trueと表示される",
+        "B": "falseと表示される",
+        "C": "実行されるが何も表示されない",
+        "D": "コンパイルエラーが発生する",
+        "E": "実行時に例外がスローされる"
+      },
+      "seikai": "D",
+      "kaisetsu": "Predicateをlambda式を利用して実装している。lambda式の引数名がstrとなっているが、これはmainメソッド内のローカル変数と重複している。同一スコープ内に同名の変数がある場合、コンパイルエラーとなる。",
+      "dndLabel": null,
+      "subsectionId": 428,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.4"
+    },
+    {
+      "mondaiId": 2926,
+      "mondaiName": "8_6_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "Javaのラムダ式に関して、正しいものをすべて選びなさい。",
+      "sentakushi": {
+        "A": "ラムダ式が使えるようになったのはJava 8以降である。",
+        "B": "ラムダ式で実装可能なインタフェースは関数型インタフェースのみである。",
+        "C": "ラムダ式で実装可能なインタフェースは、必ずラムダ式で実装しなければならない。",
+        "D": "上記はすべて正しくない。"
+      },
+      "seikai": "A,B",
+      "kaisetsu": "<div>JavaではJava 8で初めてラムダ式が導入されました。<br /><br /></div>\r\n<div>Javaの場合、ラムダ式で実装可能なインタフェースは関数型インタフェースのみです。</div>\r\n<div><br />Javaでは、インタフェースを実装する場合は、そのインタフェースをimplementsしたクラスを定義します。<br />その方法の一つとして「匿名クラス」があり、さらに「匿名クラスの省略記法にあたるもの」が「ラムダ式」です。</div>\r\n<div>ラムダ式で実装可能なものであっても、「匿名クラス」などの実装方法で実装しても問題ありません。</div>",
+      "dndLabel": null,
+      "subsectionId": 428,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 2928,
+      "mondaiName": "8_6_確認問題③",
+      "mondaiType": 2,
+      "mondaiText": "Javaのラムダ式に関して、正しいものをすべて選びなさい。",
+      "sentakushi": {
+        "A": "開発対象のJavaのバージョンによらず、積極的にラムダ式を使って実装すべきである。",
+        "B": "ラムダ式は関数型インタフェースを実装する際の省略記法の一種である。",
+        "C": "ラムダ式のもととなる関数型インタフェースは基本的に自力で定義する必要がある。",
+        "D": "上記はすべて正しくない。"
+      },
+      "seikai": "B",
+      "kaisetsu": "<div>Javaで初めてラムダ式が導入されたのはJava 8です。もしそれより前のバージョンのJavaを対象に開発する場合は、ラムダ式が使えません。</div>\r\n<div>参考までに、Java 7 以前の環境はすでにサポート期間が終了していますが、システム改修などの場合は、こういった「サポート終了版」の環境が開発対象になる可能性はゼロではありません。</div>\r\n<div>&nbsp;</div>\r\n<div>ラムダ式は関数型インタフェースを実装する際の省略記法の一種です。<br /><br /></div>\r\n<div>ラムダ式のもととなる、よく使われる関数型インタフェースは java.util.funcitonパッケージに予め定義されています。</div>",
+      "dndLabel": null,
+      "subsectionId": 428,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.2"
+    },
+    {
+      "mondaiId": 1632,
+      "mondaiName": "8_7_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "次の中で、インタフェースPredicateをラムダ式を利用して実装した。コンパイルエラーになるものを4つ選んでください。",
+      "sentakushi": {
+        "A": "Predicate a = (t) -> true;",
+        "B": "Predicate b = () -> true;",
+        "C": "Predicate c = t -> true;",
+        "D": "Predicate d = (Object t) -> true;",
+        "E": "Precicate e = Object t -> true;",
+        "F": "Predicate f = (t) -> return true;",
+        "G": "Predicate g = t -> {\r\n\treturn true;\r\n};",
+        "H": "Predicate h = (t) -> {\r\n\ttrue;\r\n};"
+      },
+      "seikai": "B,E,F,H",
+      "kaisetsu": "<div>lambda式には省略記法がある。省略しない場合は以下のようになる。</div>\r\n<div>\r\n<pre class=\"language-java\"><code>(引数の型名 抽象メソッドの引数名) -&gt; {\r\n      処理内容;\r\n      return 戻り値;\r\n}</code></pre>\r\n</div>\r\n<div>lambda式で省略記法を利用する場合、以下のような省略が可能である。</div>\r\n<div>&nbsp;</div>\r\n<div>1　引数の型名は省略可能である。ただし、省略する場合はすべての引数で型名を省略する。</div>\r\n<div>2　処理内容がreturn文のみの場合、{}とreturnキーワードを同時に省略可能である。ただし、省略する場合は{ }とreturnの両方を省略する。</div>\r\n<div>3　戻り値が無い場合(戻り値がvoid型の場合)はreturn文を省略できる。</div>\r\n<div>4　抽象メソッドの処理内容が1行だけの場合、{}は省略してもよい。</div>\r\n<div>5　抽象メソッドの引数が1つだけの場合、引数の部分の()は省略してもよい。ただし、この場合型名は必ず省略する。引数が2つ以上の場合や引数が無い場合は()の省略はできない。</div>\r\n<div>&nbsp;</div>\r\n<div>A.Predicate a = (t) -&gt; true; //OK 1,2 に従っている</div>\r\n<div>&nbsp;</div>\r\n<div>B.Predicate b = () -&gt; true; //Predicateは引数を1つ取る。引数そのものは省略できないためコンパイルエラー</div>\r\n<div>&nbsp;</div>\r\n<div>C.Predicate c = t -&gt; true; //OK 1,2,5に従っている</div>\r\n<div>&nbsp;</div>\r\n<div>D.Predicate d = (Object t) -&gt; true; //OK 2に従っている</div>\r\n<div>&nbsp;</div>\r\n<div>E.Precicate e = Object t -&gt; true; //2には従っているが、5に反している</div>\r\n<div>&nbsp;</div>\r\n<div>F.Predicate f = (t) -&gt; return true; //1には従っているが、2に反している</div>\r\n<div>&nbsp;</div>\r\n<div>G.Predicate g = t -&gt; { //OK 1,5に従っている</div>\r\n<div>&nbsp; &nbsp; return true;</div>\r\n<div>};</div>\r\n<div>&nbsp;</div>\r\n<div>H.Predicate h = (t) -&gt; { //1には従っているが2に反している</div>\r\n<div>&nbsp; &nbsp; true;</div>\r\n<div>};</div>",
+      "dndLabel": null,
+      "subsectionId": 429,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.1"
+    }
+  ]
+}
