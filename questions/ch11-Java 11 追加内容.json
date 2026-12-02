@@ -1,0 +1,119 @@
+{
+  "bookId": 6,
+  "bookTitle": "Java Silver 対策講座",
+  "chapter": 11,
+  "chapterTitle": "Java 11 追加内容",
+  "sectionId": 78,
+  "questionCount": 5,
+  "source": "BOOKNS「問題を解く」(server.bookns.jp global/api/v1 mondais/search・読み取り専用取得)",
+  "fetchedAt": "2026-12-02",
+  "questions": [
+    {
+      "mondaiId": 5776,
+      "mondaiName": "10_2_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "次のメソッド定義のうち、コンパイルエラーとなるものを全て選択してください。",
+      "sentakushi": {
+        "A": "void methodA(int... i) {}",
+        "B": "void methodB(int... i, String str) {}",
+        "C": "void methodC(int i, String... str) {}",
+        "D": "void methodD(int... i, String... str) {}"
+      },
+      "seikai": "B,D",
+      "kaisetsu": "可変長引数を使用してメソッドを定義する場合、以下のルールがあります。<br />・可変長引数は１つしか使用できない<br />・可変長引数は最後に置く<br />これらのルールから外れた選択肢B,Dはコンパイルエラーになります。",
+      "dndLabel": null,
+      "subsectionId": 438,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 5777,
+      "mondaiName": "10_3_確認問題①",
+      "mondaiType": 2,
+      "mondaiText": "次の選択肢のうち、ローカル変数型推論『var』を使用できないものを全て選択してください。",
+      "sentakushi": {
+        "A": "メソッドの戻り値",
+        "B": "メソッドの引数",
+        "C": "コンストラクタの引数",
+        "D": "メンバ変数"
+      },
+      "seikai": "A,B,C,D",
+      "kaisetsu": "varはメソッドの引数、コンストラクタの引数、メソッドの戻り値、メンバ変数、catchブロックで使用することができません。",
+      "dndLabel": null,
+      "subsectionId": 439,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 12652,
+      "mondaiName": "ローカル変数型推論(var)",
+      "mondaiType": 2,
+      "mondaiText": "以下のvarを使用した変数宣言の中でコンパイルエラーとならないものを2つ選択しなさい。",
+      "sentakushi": {
+        "A": "var a = null;",
+        "B": "var b;",
+        "C": "var c = 3;",
+        "D": "var d = () -> {};",
+        "E": "var e = {\"あ\",\"い\"};",
+        "F": "var f = new ArrayList<>();"
+      },
+      "seikai": "C,F",
+      "kaisetsu": "varを使用した型推論の問題です。<br />=(代入演算子)の側から型が特定できない場合に、コンパイルエラーとなります。<br /><br />A : var a = null;<br />型が特定できないため、コンパイルエラーです。<br /><br />B : var b;<br />型が特定できないため、コンパイルエラーです。<br /><br />C : var c = 3;<br />リテラルの3はint型として扱われますので、int型と推論できますので、エラーになりません。<br />long型の場合にも var c = 3l;のようにlを付ければ問題ありません。<br /><br />D : var d = () -&gt; {};<br />ラムダ式だけでは型を特定できないため、コンパイルエラーです。<br /><br />E : var e = {\"あ\",\"い\"};<br />{\"あ\",\"い\"}のような配列初期化子は型を明示しないと使えません。<br />var e = new String[] {\"あ\", \"い\"};のような形で書けばエラーとなりません。<br /><br />F : var f = new ArrayList&lt;&gt;();<br />ダイヤモンド演算子の中を空にすると、ArrayList&lt;Object&gt;型となるルールがあります。<br />よってエラーになりません。",
+      "dndLabel": null,
+      "subsectionId": 439,
+      "orderId": 99999,
+      "isBasic": 0,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.2"
+    },
+    {
+      "mondaiId": 5779,
+      "mondaiName": "10_4_確認問題①",
+      "mondaiType": 1,
+      "mondaiText": "次のjavaコマンドのオプションのうち、クラスファイルの検索先を指定する際に使用されるものを１つ選択してください。",
+      "sentakushi": {
+        "A": "-classpath",
+        "B": "--module-path",
+        "C": "-jar",
+        "D": "-version"
+      },
+      "seikai": "A",
+      "kaisetsu": "javaコマンドで実行時にクラスファイルの検索先を指定するオプションは『-classpath』または『-cp』です。<br />『--module-path』は&nbsp;モジュールの検索先を指定します。<br />『-jar』は.jarファイルを実行します。<br />『-version』はJavaのバージョンを表示します。",
+      "dndLabel": null,
+      "subsectionId": 440,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    },
+    {
+      "mondaiId": 5780,
+      "mondaiName": "10_5_確認問題①",
+      "mondaiType": 1,
+      "mondaiText": "次の選択肢のうち、モジュールの宣言を行うファイルの名前はどれでしょう？１つ選択してください。",
+      "sentakushi": {
+        "A": "moduleinfo.java",
+        "B": "module-info.java",
+        "C": "module.java",
+        "D": "moduleInfo.java"
+      },
+      "seikai": "B",
+      "kaisetsu": "モジュールの宣言を行うためには『module-info.java』という名前のファイルを配置し、記述する必要があります。",
+      "dndLabel": null,
+      "subsectionId": 441,
+      "orderId": 99999,
+      "isBasic": 1,
+      "isExam": 0,
+      "isAdvanced": 0,
+      "version": "1.0.0"
+    }
+  ]
+}
