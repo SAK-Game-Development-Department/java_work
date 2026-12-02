@@ -22,7 +22,7 @@ Oracle Certified Java Programmer, Silver SE 11対策として受講した講座�
 
 ## 使い方
 
-- 見出しは「N-M. 節題」の形式で、Nが章(TOC番号)、Mが小節番号。
+- 見出しは「N-M. 節題」の形式で、Nが章(TOC)番号、Mが小節番号。
 - 各章の最終節はまとめ(第11章を除く)。
 - 試験前提: Oracle Certified Java Programmer, Silver SE 11(SE17対応版)。
 ## 問題を解く(310問)
