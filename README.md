@@ -27,20 +27,20 @@ Oracle Certified Java Programmer, Silver SE 11対策として受講した講座�
 - 試験前提: Oracle Certified Java Programmer, Silver SE 11(SE17対応版)。
 ## 問題を解く(310問)
 
-講座の「問題を解く」に収録される確認問題310問を、章別のJSONファイル(`questions/chN-章題.json`)に採録した。出所はserver.bookns.jpのmondais/searchからの読み取り専用取得(2026-12-02)で、baseInfo/allの`mondaiData`と全件数(310/310)を照合済みである。
+講座の「問題を解く」に収録される確認問題310問を、章別のJSONファイル(`問題を解く/chN-章題.json`)に採録した。出所はserver.bookns.jpのmondais/searchからの読み取り専用取得(2026-12-02)で、baseInfo/allの`mondaiData`と全件数(310/310)を照合済みである。
 
 | ファイル | 章(TOC番号) | 問数 |
 | --- | --- | --- |
-| questions/ch2-オブジェクト指向.json | 第2章 オブジェクト指向 | 18 |
-| questions/ch3-Java基礎.json | 第3章 Java基礎 | 38 |
-| questions/ch4-Javaアルゴリズム.json | 第4章 Javaアルゴリズム | 43 |
-| questions/ch5-配列.json | 第5章 配列 | 30 |
-| questions/ch6-クラス定義.json | 第6章 クラス定義 | 45 |
-| questions/ch7-継承、ポリモフィズム.json | 第7章 継承、ポリモフィズム | 68 |
-| questions/ch8-例外処理.json | 第8章 例外処理 | 33 |
-| questions/ch9-ラムダ式.json | 第9章 ラムダ式 | 9 |
-| questions/ch10-Java 8 のAPI.json | 第10章 Java 8のAPI | 6 |
-| questions/ch11-Java 11 追加内容.json | 第11章 Java 11追加内容 | 5 |
-| questions/ch12-Java 17 追加内容.json | 第12章 Java 17追加内容 | 15 |
+| 問題を解く/ch2-オブジェクト指向.json | 第2章 オブジェクト指向 | 18 |
+| 問題を解く/ch3-Java基礎.json | 第3章 Java基礎 | 38 |
+| 問題を解く/ch4-Javaアルゴリズム.json | 第4章 Javaアルゴリズム | 43 |
+| 問題を解く/ch5-配列.json | 第5章 配列 | 30 |
+| 問題を解く/ch6-クラス定義.json | 第6章 クラス定義 | 45 |
+| 問題を解く/ch7-継承、ポリモフィズム.json | 第7章 継承、ポリモフィズム | 68 |
+| 問題を解く/ch8-例外処理.json | 第8章 例外処理 | 33 |
+| 問題を解く/ch9-ラムダ式.json | 第9章 ラムダ式 | 9 |
+| 問題を解く/ch10-Java 8 のAPI.json | 第10章 Java 8のAPI | 6 |
+| 問題を解く/ch11-Java 11 追加内容.json | 第11章 Java 11追加内容 | 5 |
+| 問題を解く/ch12-Java 17 追加内容.json | 第12章 Java 17追加内容 | 15 |
 
 各ファイルは当該章の問題を`subsectionId`順、同一小節内は`mondaiId`順に並べる。問題文(mondaiText)・選択肢・正解(seikai)・解説(kaisetsu)はAPI応答の原文のまま採録し、選択肢(sentakushi)のみJSON文字列から配列へ構造化した。問題形式は`mondaiType`欄(1=単一選択、2=複数選択、4=並べ替え)で区別する。
