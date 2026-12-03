@@ -2,7 +2,7 @@
 
 Java Silver(SE 11、SE17対応版)対策学習ノート。
 
-Oracle Certified Java Programmer, Silver SE 11対策として受講した講座教材の内容を、章ごとに1ファイルの構造化ノート(`教材ノート/chN-章題.md`)にまとめた個人的な学習記録である。教材は第三者コンテンツのため、逐語の全コピーではなく、各節の用語定義・規則・一覧を再構成して採録している。
+Oracle Certified Java Programmer, Silver SE 11対策として受講した講座教材の内容を、章ごとに1ファイルの構造化ノート(`教材ノート/chN-章題.md`)にまとめた個人的な学習記録である。教材は第三者コンテンツのため、逐語の全コピーではなく、各節の用語定義・規則・一覧を再構成して採録している。repoは`教材ノート/`、`問題を解く/`、`OOP課題/`の3フォルダに整理している。
 
 ## 構成
 
@@ -25,6 +25,7 @@ Oracle Certified Java Programmer, Silver SE 11対策として受講した講座�
 - 見出しは「N-M. 節題」の形式で、Nが章(TOC)番号、Mが小節番号。
 - 各章の最終節はまとめ(第11章を除く)。
 - 試験前提: Oracle Certified Java Programmer, Silver SE 11(SE17対応版)。
+
 ## 問題を解く(310問)
 
 講座の「問題を解く」に収録される確認問題310問を、章別のJSONファイル(`問題を解く/chN-章題.json`)に採録した。出所はserver.bookns.jpのmondais/searchからの読み取り専用取得(2026-12-02)で、baseInfo/allの`mondaiData`と全件数(310/310)を照合済みである。
@@ -44,3 +45,7 @@ Oracle Certified Java Programmer, Silver SE 11対策として受講した講座�
 | 問題を解く/ch12-Java 17 追加内容.json | 第12章 Java 17追加内容 | 15 |
 
 各ファイルは当該章の問題を`subsectionId`順、同一小節内は`mondaiId`順に並べる。問題文(mondaiText)・選択肢・正解(seikai)・解説(kaisetsu)はAPI応答の原文のまま採録し、選択肢(sentakushi)のみJSON文字列から配列へ構造化した。問題形式は`mondaiType`欄(1=単一選択、2=複数選択、4=並べ替え)で区別する。
+
+## OOP課題
+
+`OOP課題/`に、オブジェクト指向プログラミング講義のグループワーク課題PDF(第01〜10回のうち第05回を除く9本、約4.3MB)を置く。講義の配布物のため、内容の再構成・転記は行わず原本のまま保存する。
